@@ -1,0 +1,1 @@
+In this article it is described in details how to make a mapping between native library methods and JNR interface.
