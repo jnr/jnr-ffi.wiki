@@ -1,1 +1,1 @@
-This page has moved to https://github.com/jnr/jnr-ffi/tree/master/docs
+This page has moved to [User Documentation](https://github.com/jnr/jnr-ffi/tree/master/docs)
